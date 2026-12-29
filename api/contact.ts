@@ -4,7 +4,7 @@ import {
   generateRef,
   isValidEmail,
   sendViaResend,
-} from './_lib/email';
+} from './_lib/email.js';
 
 export default async function handler(req: any, res: any) {
   if (req.method !== 'POST') {
